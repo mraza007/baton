@@ -1,0 +1,25 @@
+[project]
+name = "symphony-cc"
+version = "0.1.0"
+description = "Autonomous coding agent orchestrator for GitHub Issues + Claude Code"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.0",
+    "pyyaml>=6.0",
+    "jinja2>=3.1",
+    "watchfiles>=0.20",
+]
+
+[project.scripts]
+symphony = "symphony.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio"]
