@@ -1,7 +1,9 @@
 [project]
-name = "symphony-cc"
+name = "baton"
 version = "0.1.0"
 description = "Autonomous coding agent orchestrator for GitHub Issues + Claude Code"
+readme = "README.md"
+license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
     "click>=8.0",
@@ -11,11 +13,14 @@ dependencies = [
 ]
 
 [project.scripts]
-symphony = "symphony.cli:main"
+baton = "symphony.cli:main"
 
 [build-system]
 requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["symphony*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
