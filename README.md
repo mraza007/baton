@@ -227,6 +227,10 @@ pip install -e ".[dev]"
 pytest tests/ -v
 ```
 
+## Blog Post
+
+Read the full write-up on how and why Baton was built: [I Built an Orchestrator That Watches GitHub Issues and Sends Agents to Fix Them](https://mraza007.github.io/blog/building-baton-autonomous-agent-orchestrator)
+
 ## License
 
 MIT
